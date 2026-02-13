@@ -1,0 +1,48 @@
+databaseChangeLog:
+  - changeSet:
+      id: "002"
+      author: "bank_dev"
+      changes:
+        - insert:
+            tableName: "users"
+            columns:
+              - column:
+                  name: "username"
+                  value: "admin"
+              - column:
+                  name: "email"
+                  value: "admin@bank.com"
+              - column:
+                  name: "password"
+                  value: "$2a$10$9YmI46TXokulHF0a1ZkSHeDvoV8wk7Nbg8oSScbTLz.n3.CpvuU/S" # admin123
+              - column:
+                  name: "first_name"
+                  value: "Admin"
+              - column:
+                  name: "last_name"
+                  value: "User"
+              - column:
+                  name: "role"
+                  value: "ROLE_ADMIN"
+
+        - insert:
+            tableName: "users"
+            columns:
+              - column:
+                  name: "username"
+                  value: "user"
+              - column:
+                  name: "email"
+                  value: "user@bank.com"
+              - column:
+                  name: "password"
+                  value: "$2a$10$9YmI46TXokulHF0a1ZkSHeDvoV8wk7Nbg8oSScbTLz.n3.CpvuU/S" # admin123
+              - column:
+                  name: "first_name"
+                  value: "Regular"
+              - column:
+                  name: "last_name"
+                  value: "User"
+              - column:
+                  name: "role"
+                  value: "ROLE_USER"
