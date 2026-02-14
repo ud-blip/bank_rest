@@ -7,8 +7,14 @@ public class CardException extends BusinessException {
         super(message, HttpStatus.BAD_REQUEST);
     }
 
+
+    public CardException(String message, HttpStatus status) {
+        super(message, status);
+    }
+
+
     public static CardException notFound() {
-        return new CardException("Card not found");
+        return new CardException("Card not found", HttpStatus.NOT_FOUND);
     }
 
     public static CardException insufficientBalance() {
